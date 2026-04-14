@@ -17,7 +17,7 @@
 <table border="1" id="jobTable">
     <thead>
         <tr>
-            <th>ID</th>
+            <th>Id</th>
             <th>Title</th>
             <th>Company</th>
             <th>Location</th>
